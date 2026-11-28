@@ -7,7 +7,7 @@
 
 Name:           %(echo %real_name | tr '_' '-')
 Epoch:          1
-Version:        13.4.49
+Version:        13.5.25
 Release:        1%{?dist}
 Summary:        CUDA GDB
 License:        GPLv3+ and GPLv3+ with exceptions and GPLv2+ and GPLv2+ with exceptions and GPL+ and LGPLv2+ and LGPLv3+ and BSD and Public Domain and GFDL
@@ -57,6 +57,9 @@ cp -f extras/Debugger/include/* %{buildroot}%{_includedir}/
 %{_includedir}/cuda_stdint.h
 
 %changelog
+* Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 1:13.5.25-1
+- Update to 13.5.25.
+
 * Tue Sep 29 2026 Simone Caronni <negativo17@gmail.com> - 1:13.4.49-1
 - Update to 13.4.49.
 
